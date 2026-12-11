@@ -1,7 +1,7 @@
 plugins {
     kotlin("jvm") version "2.4.21"
     kotlin("plugin.serialization") version "2.4.21"
-    id("org.jlleitschuh.gradle.ktlint").version("11.6.1")
+    id("org.jlleitschuh.gradle.ktlint").version("15.0.0")
 }
 
 repositories {
